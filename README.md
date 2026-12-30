@@ -10,8 +10,9 @@
 
 ### Installation
 
-1. In After Effects, choose **File > Scripts > Install ScriptUI Panel** and select `Layero.jsx`.
-2. Restart After Effects and open **Layero.jsx** from the **Window** menu.
+1. Download `Layero.jsxbin` from the [release](../../releases/latest).
+2. In After Effects, choose **File > Scripts > Install ScriptUI Panel** and select `Layero.jsxbin`.
+3. Restart After Effects and open **Layero.jsxbin** from the **Window** menu.
 
 ### Add
 
@@ -44,8 +45,9 @@ If you publish Layero or a modified version of it, please include the [LICENSE](
 
 ### Kurulum
 
-1. After Effects'te **File > Scripts > Install ScriptUI Panel** komutunu çalıştırın ve `Layero.jsx` dosyasını seçin.
-2. After Effects'i yeniden başlatın ve **Window** menüsünden **Layero.jsx** panelini açın.
+1. `Layero.jsxbin` dosyasını [sürüm](../../releases/latest) sayfasından indirin.
+2. After Effects'te **File > Scripts > Install ScriptUI Panel** komutunu çalıştırın ve `Layero.jsxbin` dosyasını seçin.
+3. After Effects'i yeniden başlatın ve **Window** menüsünden **Layero.jsxbin** panelini açın.
 
 ### Add
 
